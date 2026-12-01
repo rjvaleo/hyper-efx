@@ -11,11 +11,15 @@
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
 Audio effects and a sound engine written once, for two programs:
-**MultiGrainLive** (native Rust) and **idMLab** in M Clone (Rust compiled to
-wasm32 in an AudioWorklet). Both depend on this repository by path.
+**MultiGrainLive** (native Rust) and [**idMLab**](https://thedigitalpolymath.com/idMLab-Pro/)
+(Rust compiled to wasm32 in an AudioWorklet). Both depend on this repository
+by path.
 
-The design is in MultiGrainLive's `docs/SHARED-FX.md`. The effects come from
-its `docs/HYPERPRISM.md` and `docs/EFFECT-INTAKE.md`.
+Free and open source under the MIT licence: use it, change it, put it in your
+own instruments.
+
+**Try it in a browser:** the [prism-fx rack](https://thedigitalpolymath.com/rack/)
+runs these effects on your own audio.
 
 ## Crates
 
@@ -72,3 +76,9 @@ cargo build --target wasm32-unknown-unknown --release
 
 `echo_parity` fails on Linux at present: one of its recorded values does not
 match there.
+
+## Licence
+
+MIT — see [LICENSE](LICENSE). Hyperprism, SoundHack and Lexicon are the
+names of the original products these effects are modelled on; this is an
+independent implementation, not affiliated with their makers.
